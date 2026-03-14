@@ -1,0 +1,6 @@
+﻿Build started at 12:06 PM...
+1>------ Build started: Project: IngredientAdjuster, Configuration: Debug x64 ------
+1>  IngredientAdjuster.cpp
+1>  IngredientAdjuster.vcxproj -> C:\Users\imsos\source\repos\IngredientAdjuster\x64\Debug\IngredientAdjuster.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 12:06 PM and took 02.842 seconds ==========
